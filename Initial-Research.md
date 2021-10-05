@@ -4,6 +4,8 @@
 # Articles & Papers
 https://medium.com/@andreasherman/different-ways-of-doing-relation-extraction-from-text-7362b4c3169e <br /> 
 https://doi.org/10.1093/bib/bbv087 BioNLP on dataset [1] <br /> 
+* open-source NER engine, BANNER, for biomedical NER <br />
+
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6796919/ <br /> 
 https://aclanthology.org/W18-2311.pdf <br /> 
 
